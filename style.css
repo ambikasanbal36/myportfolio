@@ -1,0 +1,230 @@
+/* --------------------------------------------------------- */
+/* GLOBAL STYLES */
+/* --------------------------------------------------------- */
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background: linear-gradient(135deg, #e3eefc, #ffffff);
+    margin: 0;
+    animation: fadeBg 1.3s ease-in-out;
+}
+
+@keyframes fadeBg {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* --------------------------------------------------------- */
+/* NAVIGATION BAR */
+/* --------------------------------------------------------- */
+nav {
+    background: #4b79a1;
+    padding: 12px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+    padding: 6px 12px;
+}
+
+nav a:hover {
+    background: #35516a;
+    border-radius: 6px;
+    transform: scale(1.1);
+}
+
+/* --------------------------------------------------------- */
+/* HEADER */
+/* --------------------------------------------------------- */
+header {
+    background: #4b79a1;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.sub-heading {
+    margin-top: 5px;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* --------------------------------------------------------- */
+/* HOME PAGE SUMMARY */
+/* --------------------------------------------------------- */
+.summary {
+    width: 70%;
+    margin: 30px auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px 30px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 18px;
+    color: #35516a;
+    line-height: 1.6;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* --------------------------------------------------------- */
+/* BUTTONS */
+/* --------------------------------------------------------- */
+.menu {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.btn, .back-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #4b79a1;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 20px;
+    transition: 0.3s;
+}
+
+.btn:hover, .back-btn:hover {
+    background: #35516a;
+    transform: translateY(-4px) scale(1.05);
+}
+
+/* --------------------------------------------------------- */
+/* BIO-DATA TABLE */
+/* --------------------------------------------------------- */
+.bio-table {
+    width: 60%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+.bio-table th,
+.bio-table td {
+    background: #f0f4f7;
+    color: #333;
+    padding: 14px;
+    border-bottom: 2px solid #dbe4ef;
+    font-size: 18px;
+    text-align: center;
+    width: 50%;
+}
+
+.bio-table tr:hover {
+    background: #e6eef8;
+}
+
+.bio-btn-container {
+    text-align: center;
+    margin-top: 35px;
+}
+
+/* --------------------------------------------------------- */
+/* MINIMAL RESUME FORMAT (STYLE B) */
+/* --------------------------------------------------------- */
+
+.resume-box {
+    width: 70%;
+    margin: 30px auto;
+    background: white;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+}
+
+.resume-section {
+    margin-bottom: 25px;
+}
+
+.resume-section h2 {
+    font-size: 22px;
+    color: #35516a;
+    border-bottom: 3px solid #4b79a1;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+}
+
+.resume-section ul {
+    margin: 10px 0;
+    padding-left: 20px;
+    line-height: 1.6;
+}
+
+/* Contact row horizontal alignment */
+.contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    line-height: 1.8;
+}
+
+.contact-row span a {
+    color: #35516a;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-row span a:hover {
+    text-decoration: underline;
+}
+
+/* CLEAN SKILLS (NO BUTTONS) */
+.skill-tags span,
+.resume-section ul li span {
+    display: inline-block;
+    margin: 5px 0;
+    font-weight: 600;
+}
+
+/* Declaration spacing */
+.resume-section p {
+    line-height: 1.6;
+}
+
+.resume-btn-container {
+    text-align: center;
+    margin: 40px 0;
+}
+
+/* --------------------------------------------------------- */
+/* RESPONSIVE DESIGN */
+/* --------------------------------------------------------- */
+@media (max-width: 768px) {
+
+    .summary, .resume-box {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .contact-row {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .bio-table {
+        width: 90%;
+    }
+}
